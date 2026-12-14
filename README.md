@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=Random%20Quote%20Generator&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=CodeAlpha%20App%20Development%20Internship%20%E2%80%A2%20Offline%20Flutter%20App&descSize=16&descAlignY=58&animation=fadeIn" alt="Random Quote Generator Banner" width="100%" />
+<img src="assets/banner.svg" alt="Random Quote Generator Banner" width="100%" />
 
 <br />
 
@@ -189,5 +189,5 @@ CodeAlpha_RandomQuoteGenerator/
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=100&section=footer" alt="Footer Wave" width="100%" />
+  <img src="assets/footer.svg" alt="Footer Wave" width="100%" />
 </div>
